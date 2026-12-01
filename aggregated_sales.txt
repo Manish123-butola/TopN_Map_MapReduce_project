@@ -1,0 +1,10 @@
+﻿Headphones	5643
+Keyboard	5405
+Laptop	5231
+Monitor	5777
+Mouse	5215
+Power Bank	5581
+Smartphone	5830
+Smartwatch	5607
+Speaker	5176
+Tablet	5655
